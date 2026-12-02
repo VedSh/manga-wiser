@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T08:41:36.828232+00:00",
+  "fetched_at": "2026-12-02T15:16:04.926937+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -2122,7 +2122,7 @@
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 80,
+        "averageScore": 79,
         "siteUrl": "https://anilist.co/manga/154159"
       },
       {
@@ -4652,7 +4652,7 @@
         },
         "chapters": 1,
         "volumes": null,
-        "averageScore": 62,
+        "averageScore": 61,
         "siteUrl": "https://anilist.co/manga/98456"
       },
       {
