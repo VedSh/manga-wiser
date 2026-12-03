@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T15:16:04.926937+00:00",
+  "fetched_at": "2026-12-03T19:52:55.501863+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -4623,7 +4623,7 @@
         },
         "chapters": 1,
         "volumes": null,
-        "averageScore": 52,
+        "averageScore": 51,
         "siteUrl": "https://anilist.co/manga/73727"
       },
       {
