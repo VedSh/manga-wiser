@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T01:15:34.794226+00:00",
+  "fetched_at": "2026-12-06T00:28:33.844372+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -4240,37 +4240,8 @@
         },
         "chapters": 1,
         "volumes": null,
-        "averageScore": 62,
+        "averageScore": 63,
         "siteUrl": "https://anilist.co/manga/123080"
-      },
-      {
-        "id": 123205,
-        "title": {
-          "romaji": "Yeojuege Beoryeojin Akdangeul Guhaneun Bangbeop",
-          "english": null,
-          "native": "여주에게 버려진 악당을 구하는 방법"
-        },
-        "description": "I tried to save the sub male lead, who was poisoned by the female lead, but an accident happened! He said he would repay the favor, but he randomly sent me to the most notorious villain, the Family of Assassins?!\n<br><br>\nThe family that consists of the oldest brother, a knight in the Imperial Army preparing for a revolt, the second brother, a reverend with a large bounty on his head, and a father who is the greatest villain of all time...\n<br><br>\nWill I be safe in this villainous family throughout my three-year contract?\n<br><br>\n<i>Note: Promotional prologue for the homonym web novel.</i>",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b123205-K5TUInzgl4l0.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b123205-K5TUInzgl4l0.jpg"
-        },
-        "genres": [
-          "Fantasy",
-          "Romance"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2019,
-          "month": 1,
-          "day": 25
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": 62,
-        "siteUrl": "https://anilist.co/manga/123205"
       },
       {
         "id": 121337,
@@ -4301,6 +4272,35 @@
         "volumes": null,
         "averageScore": 63,
         "siteUrl": "https://anilist.co/manga/121337"
+      },
+      {
+        "id": 123205,
+        "title": {
+          "romaji": "Yeojuege Beoryeojin Akdangeul Guhaneun Bangbeop",
+          "english": null,
+          "native": "여주에게 버려진 악당을 구하는 방법"
+        },
+        "description": "I tried to save the sub male lead, who was poisoned by the female lead, but an accident happened! He said he would repay the favor, but he randomly sent me to the most notorious villain, the Family of Assassins?!\n<br><br>\nThe family that consists of the oldest brother, a knight in the Imperial Army preparing for a revolt, the second brother, a reverend with a large bounty on his head, and a father who is the greatest villain of all time...\n<br><br>\nWill I be safe in this villainous family throughout my three-year contract?\n<br><br>\n<i>Note: Promotional prologue for the homonym web novel.</i>",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b123205-K5TUInzgl4l0.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b123205-K5TUInzgl4l0.jpg"
+        },
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2019,
+          "month": 1,
+          "day": 25
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": 62,
+        "siteUrl": "https://anilist.co/manga/123205"
       },
       {
         "id": 123213,
