@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T00:28:33.844372+00:00",
+  "fetched_at": "2026-12-07T00:33:12.709162+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -1452,36 +1452,6 @@
         "siteUrl": "https://anilist.co/manga/144957"
       },
       {
-        "id": 109957,
-        "title": {
-          "romaji": "Dubeon Saneun Ranker",
-          "english": "Second Life Ranker",
-          "native": "두번사는랭커"
-        },
-        "description": "Yeonwoo’s brother disappeared years ago, and he’s devastated to learn of his death. As he copes with his loss, he’s given a pocket watch and learns there’s more to his brother’s death: he was betrayed while competing in the Tower of the Sun God. Now it’s Yeonwoo’s turn to use the knowledge his brother left behind. Can Yeonwoo (call sign: Cain) navigate that world and gain enough power and experience to reach the top of the tower, defeating his brother’s enemies and all those who stand in his way?\n<br><br>\n(Source: Tapas)",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx109957-EgJWdR7l9TBG.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx109957-EgJWdR7l9TBG.jpg"
-        },
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "status": "RELEASING",
-        "format": "MANGA",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2019,
-          "month": 5,
-          "day": 16
-        },
-        "chapters": null,
-        "volumes": null,
-        "averageScore": 77,
-        "siteUrl": "https://anilist.co/manga/109957"
-      },
-      {
         "id": 149332,
         "title": {
           "romaji": "Geomsulmyeongga Mangnaeadeul",
@@ -1510,6 +1480,36 @@
         "volumes": null,
         "averageScore": 79,
         "siteUrl": "https://anilist.co/manga/149332"
+      },
+      {
+        "id": 109957,
+        "title": {
+          "romaji": "Dubeon Saneun Ranker",
+          "english": "Second Life Ranker",
+          "native": "두번사는랭커"
+        },
+        "description": "Yeonwoo’s brother disappeared years ago, and he’s devastated to learn of his death. As he copes with his loss, he’s given a pocket watch and learns there’s more to his brother’s death: he was betrayed while competing in the Tower of the Sun God. Now it’s Yeonwoo’s turn to use the knowledge his brother left behind. Can Yeonwoo (call sign: Cain) navigate that world and gain enough power and experience to reach the top of the tower, defeating his brother’s enemies and all those who stand in his way?\n<br><br>\n(Source: Tapas)",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx109957-EgJWdR7l9TBG.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx109957-EgJWdR7l9TBG.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "status": "RELEASING",
+        "format": "MANGA",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2019,
+          "month": 5,
+          "day": 16
+        },
+        "chapters": null,
+        "volumes": null,
+        "averageScore": 77,
+        "siteUrl": "https://anilist.co/manga/109957"
       },
       {
         "id": 118408,
@@ -1665,6 +1665,35 @@
         "siteUrl": "https://anilist.co/manga/116353"
       },
       {
+        "id": 117324,
+        "title": {
+          "romaji": "Nan Hao Shang Feng",
+          "english": null,
+          "native": "南号尚风"
+        },
+        "description": "A comedy about two ordinary high school boys.",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx117324-97mHyfJGwpBq.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117324-97mHyfJGwpBq.jpg"
+        },
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "status": "RELEASING",
+        "format": "MANGA",
+        "countryOfOrigin": "CN",
+        "startDate": {
+          "year": 2019,
+          "month": 1,
+          "day": 20
+        },
+        "chapters": null,
+        "volumes": null,
+        "averageScore": 84,
+        "siteUrl": "https://anilist.co/manga/117324"
+      },
+      {
         "id": 85850,
         "title": {
           "romaji": "19 Tian",
@@ -1693,35 +1722,6 @@
         "volumes": null,
         "averageScore": 84,
         "siteUrl": "https://anilist.co/manga/85850"
-      },
-      {
-        "id": 117324,
-        "title": {
-          "romaji": "Nan Hao Shang Feng",
-          "english": null,
-          "native": "南号尚风"
-        },
-        "description": "A comedy about two ordinary high school boys.",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx117324-97mHyfJGwpBq.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117324-97mHyfJGwpBq.jpg"
-        },
-        "genres": [
-          "Comedy",
-          "Slice of Life"
-        ],
-        "status": "RELEASING",
-        "format": "MANGA",
-        "countryOfOrigin": "CN",
-        "startDate": {
-          "year": 2019,
-          "month": 1,
-          "day": 20
-        },
-        "chapters": null,
-        "volumes": null,
-        "averageScore": 84,
-        "siteUrl": "https://anilist.co/manga/117324"
       },
       {
         "id": 104494,
@@ -2122,7 +2122,7 @@
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 80,
+        "averageScore": 79,
         "siteUrl": "https://anilist.co/manga/154159"
       },
       {
@@ -4303,6 +4303,35 @@
         "siteUrl": "https://anilist.co/manga/123205"
       },
       {
+        "id": 136173,
+        "title": {
+          "romaji": "Huhoe Gwanggongui Yeodongsaengi Doeeotda",
+          "english": null,
+          "native": "후회 광공의 여동생이 되었다"
+        },
+        "description": "I’ve transmigrated into the world of the BL webtoon \"In The House of Dolls, There’s Another Doll Living There\" where I left my one and only spiteful comment. On top of that, I become the adopted younger sister of my favorite character: the obsessive male lead who is later regretful for his actions but still dies along with the duke in the end.\n<br><br>\nSo, I was determined. Since I have transmigrated into this world, I can’t stand by and watch my favorite character die. Additionally, I also don’t want to die. That’s why, author, I'll need to change the tags and the ending of this webtoon slightly! From \"Obsessive Male lead\" to \"Considerate Male Lead\". From \"Sad Ending\" to \"Happy Ending\".\n<br><br>\n(Source: Kakao, translated)\n<br><br>\n<I>Note: This is a promotional manhwa for the web novel of the same name.</I>",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx136173-Eq1t8y1kHQ09.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136173-Eq1t8y1kHQ09.jpg"
+        },
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2021,
+          "month": 2,
+          "day": 4
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": 64,
+        "siteUrl": "https://anilist.co/manga/136173"
+      },
+      {
         "id": 123213,
         "title": {
           "romaji": "Agnyeo Maker",
@@ -4331,35 +4360,6 @@
         "volumes": null,
         "averageScore": 65,
         "siteUrl": "https://anilist.co/manga/123213"
-      },
-      {
-        "id": 136173,
-        "title": {
-          "romaji": "Huhoe Gwanggongui Yeodongsaengi Doeeotda",
-          "english": null,
-          "native": "후회 광공의 여동생이 되었다"
-        },
-        "description": "I’ve transmigrated into the world of the BL webtoon \"In The House of Dolls, There’s Another Doll Living There\" where I left my one and only spiteful comment. On top of that, I become the adopted younger sister of my favorite character: the obsessive male lead who is later regretful for his actions but still dies along with the duke in the end.\n<br><br>\nSo, I was determined. Since I have transmigrated into this world, I can’t stand by and watch my favorite character die. Additionally, I also don’t want to die. That’s why, author, I'll need to change the tags and the ending of this webtoon slightly! From \"Obsessive Male lead\" to \"Considerate Male Lead\". From \"Sad Ending\" to \"Happy Ending\".\n<br><br>\n(Source: Kakao, translated)\n<br><br>\n<I>Note: This is a promotional manhwa for the web novel of the same name.</I>",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx136173-Eq1t8y1kHQ09.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136173-Eq1t8y1kHQ09.jpg"
-        },
-        "genres": [
-          "Fantasy",
-          "Romance"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2021,
-          "month": 2,
-          "day": 4
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": 64,
-        "siteUrl": "https://anilist.co/manga/136173"
       },
       {
         "id": 121336,
