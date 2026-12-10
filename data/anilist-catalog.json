@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T03:54:01.588614+00:00",
+  "fetched_at": "2026-12-10T07:50:51.717755+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -1300,6 +1300,36 @@
         "siteUrl": "https://anilist.co/manga/163824"
       },
       {
+        "id": 132144,
+        "title": {
+          "romaji": "Hwasangwihwan",
+          "english": "Return of the Blossoming Blade",
+          "native": "화산귀환"
+        },
+        "description": "When Cheong-Myeong of the Mount Hua Sect awakens a hundred years in the future, his last memories are of a bloody battle against the Leader of the Demonic Cult, the evil Cheon-Ma. The battle almost saw the end of the Ten Great Sects of ancient China, when Cheong-Myeong ended the hard-fought struggle by striking down Cheon-Ma. Soon after, he succumbed to his wounds, filled with regret at their pyrrhic victory. All is not lost, however, as he awakens to his second chance at life. Shocked to find his beloved Mount Hua Sect reduced to a mere shadow of itself in the present day, Cheong-Myeong embarks on a journey to restore Mount Hua to its former glory.<br>\n<br>\n(Source: WEBTOON, edited)",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx132144-i5B4VnG9sRgh.png",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132144-i5B4VnG9sRgh.png"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "status": "RELEASING",
+        "format": "MANGA",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2021,
+          "month": 3,
+          "day": 23
+        },
+        "chapters": null,
+        "volumes": null,
+        "averageScore": 85,
+        "siteUrl": "https://anilist.co/manga/132144"
+      },
+      {
         "id": 86848,
         "title": {
           "romaji": "Oemo Jisangjuui",
@@ -1329,36 +1359,6 @@
         "volumes": null,
         "averageScore": 78,
         "siteUrl": "https://anilist.co/manga/86848"
-      },
-      {
-        "id": 132144,
-        "title": {
-          "romaji": "Hwasangwihwan",
-          "english": "Return of the Blossoming Blade",
-          "native": "화산귀환"
-        },
-        "description": "When Cheong-Myeong of the Mount Hua Sect awakens a hundred years in the future, his last memories are of a bloody battle against the Leader of the Demonic Cult, the evil Cheon-Ma. The battle almost saw the end of the Ten Great Sects of ancient China, when Cheong-Myeong ended the hard-fought struggle by striking down Cheon-Ma. Soon after, he succumbed to his wounds, filled with regret at their pyrrhic victory. All is not lost, however, as he awakens to his second chance at life. Shocked to find his beloved Mount Hua Sect reduced to a mere shadow of itself in the present day, Cheong-Myeong embarks on a journey to restore Mount Hua to its former glory.<br>\n<br>\n(Source: WEBTOON, edited)",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx132144-i5B4VnG9sRgh.png",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132144-i5B4VnG9sRgh.png"
-        },
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "status": "RELEASING",
-        "format": "MANGA",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2021,
-          "month": 3,
-          "day": 23
-        },
-        "chapters": null,
-        "volumes": null,
-        "averageScore": 85,
-        "siteUrl": "https://anilist.co/manga/132144"
       },
       {
         "id": 123573,
@@ -2064,6 +2064,37 @@
         "siteUrl": "https://anilist.co/manga/112378"
       },
       {
+        "id": 154159,
+        "title": {
+          "romaji": "Zhe Ge Hun Fanzheng Ye Yao Wandan",
+          "english": "The Broken Ring: This Marriage Will Fail Anyway",
+          "native": "这个婚反正也要完蛋"
+        },
+        "description": "When six-year-old Inés laid eyes on the handsome heir to House Escalante, she promptly made the boy her fiancé. Since noble men are all the same, she figured she might as well choose a pretty one. But Lord Cárcel isn't ready for this sort of commitment just yet, and he spends the next decade and a half avoiding the marriage at all costs! Luckily, that's no trouble for Inés, as this marriage failing is exactly what she wants. In fact, he has her blessing to sow his wild oats as long as he stays out of her business. Unfortunately, being a playboy isn't as fun when your fiancée gives you permission. And doesn't this mean she's cheating on him too? Now, Cárcel is determined to change Inés' mind about him and prove he can be the husband she's always wanted.\n<BR><BR>\n(Source: Tappytoon)\n<br><br>\n<I>Note: First released in English, with the initial eligible release in Chinese followed by Korean, making it a manhua by AniList standards.</i>",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx154159-gppMB0osgXMa.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx154159-gppMB0osgXMa.jpg"
+        },
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Psychological",
+          "Romance"
+        ],
+        "status": "RELEASING",
+        "format": "MANGA",
+        "countryOfOrigin": "CN",
+        "startDate": {
+          "year": 2022,
+          "month": 6,
+          "day": 30
+        },
+        "chapters": null,
+        "volumes": null,
+        "averageScore": 80,
+        "siteUrl": "https://anilist.co/manga/154159"
+      },
+      {
         "id": 167372,
         "title": {
           "romaji": "Siling Fashi! Wo Ji Shi Tianzai",
@@ -2093,37 +2124,6 @@
         "volumes": null,
         "averageScore": 72,
         "siteUrl": "https://anilist.co/manga/167372"
-      },
-      {
-        "id": 154159,
-        "title": {
-          "romaji": "Zhe Ge Hun Fanzheng Ye Yao Wandan",
-          "english": "The Broken Ring: This Marriage Will Fail Anyway",
-          "native": "这个婚反正也要完蛋"
-        },
-        "description": "When six-year-old Inés laid eyes on the handsome heir to House Escalante, she promptly made the boy her fiancé. Since noble men are all the same, she figured she might as well choose a pretty one. But Lord Cárcel isn't ready for this sort of commitment just yet, and he spends the next decade and a half avoiding the marriage at all costs! Luckily, that's no trouble for Inés, as this marriage failing is exactly what she wants. In fact, he has her blessing to sow his wild oats as long as he stays out of her business. Unfortunately, being a playboy isn't as fun when your fiancée gives you permission. And doesn't this mean she's cheating on him too? Now, Cárcel is determined to change Inés' mind about him and prove he can be the husband she's always wanted.\n<BR><BR>\n(Source: Tappytoon)\n<br><br>\n<I>Note: First released in English, with the initial eligible release in Chinese followed by Korean, making it a manhua by AniList standards.</i>",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx154159-gppMB0osgXMa.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx154159-gppMB0osgXMa.jpg"
-        },
-        "genres": [
-          "Drama",
-          "Fantasy",
-          "Psychological",
-          "Romance"
-        ],
-        "status": "RELEASING",
-        "format": "MANGA",
-        "countryOfOrigin": "CN",
-        "startDate": {
-          "year": 2022,
-          "month": 6,
-          "day": 30
-        },
-        "chapters": null,
-        "volumes": null,
-        "averageScore": 79,
-        "siteUrl": "https://anilist.co/manga/154159"
       },
       {
         "id": 108984,
@@ -4215,35 +4215,6 @@
         "siteUrl": "https://anilist.co/manga/121110"
       },
       {
-        "id": 123080,
-        "title": {
-          "romaji": "Pogguneur Girdeurigo Domachyeobeoryeossda",
-          "english": null,
-          "native": "폭군을 길들이고 도망쳐버렸다"
-        },
-        "description": "God gave me a chance to relive my life. Before the rebirth, I had been used for the past 400 years as the empire's sword. And so, I swore to destroy the empire. I found the young prince of the country and became his teacher. I taught him how to become a tyrant and asked for the country. <br>\n<br>\n\"I will do the lady's will.\"<br>\n<br>\nHe conquered the whole empire for me, and I ran away.<br>\n<br>\n\"I came to take you, Charlize Ronan.\" Dylan became a perfect tyrant and searched the entire empire for me.<br>\n<br>\n\"You tamed me, so why did you run away?\"\n",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx123080-F5HdXuLHMMDm.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx123080-F5HdXuLHMMDm.jpg"
-        },
-        "genres": [
-          "Fantasy",
-          "Romance"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2019,
-          "month": 2,
-          "day": 22
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": 63,
-        "siteUrl": "https://anilist.co/manga/123080"
-      },
-      {
         "id": 121337,
         "title": {
           "romaji": "Agineun Akdangeul Kiunda",
@@ -4272,6 +4243,35 @@
         "volumes": null,
         "averageScore": 63,
         "siteUrl": "https://anilist.co/manga/121337"
+      },
+      {
+        "id": 123080,
+        "title": {
+          "romaji": "Pogguneur Girdeurigo Domachyeobeoryeossda",
+          "english": null,
+          "native": "폭군을 길들이고 도망쳐버렸다"
+        },
+        "description": "God gave me a chance to relive my life. Before the rebirth, I had been used for the past 400 years as the empire's sword. And so, I swore to destroy the empire. I found the young prince of the country and became his teacher. I taught him how to become a tyrant and asked for the country. <br>\n<br>\n\"I will do the lady's will.\"<br>\n<br>\nHe conquered the whole empire for me, and I ran away.<br>\n<br>\n\"I came to take you, Charlize Ronan.\" Dylan became a perfect tyrant and searched the entire empire for me.<br>\n<br>\n\"You tamed me, so why did you run away?\"\n",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx123080-F5HdXuLHMMDm.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx123080-F5HdXuLHMMDm.jpg"
+        },
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2019,
+          "month": 2,
+          "day": 22
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": 63,
+        "siteUrl": "https://anilist.co/manga/123080"
       },
       {
         "id": 123205,
