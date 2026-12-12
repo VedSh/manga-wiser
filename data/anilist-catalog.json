@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T09:23:30.970852+00:00",
+  "fetched_at": "2026-12-12T09:52:18.103292+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -1326,7 +1326,7 @@
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 84,
+        "averageScore": 85,
         "siteUrl": "https://anilist.co/manga/132144"
       },
       {
@@ -2035,35 +2035,6 @@
         "siteUrl": "https://anilist.co/manga/146267"
       },
       {
-        "id": 112378,
-        "title": {
-          "romaji": "Jintian De Ta Yeshi Ruci Keai",
-          "english": "She Is Also Cute Today",
-          "native": "今天的她也是如此可爱"
-        },
-        "description": "\"I'm into someone.\" Cang Shu, a straight-A student who always indulges in learning and has no passion for social contact, actually announces in public that she likes the poor student Qi Lin?! Thanks to a misunderstanding, the two of them begin to get to know each other. When a girl who disdains to make friends meets another girl who desires to be loved, what will occur between them?<br><br>\n(Source: Webcomics)",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx112378-ufgyCtdJMXkw.png",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx112378-ufgyCtdJMXkw.png"
-        },
-        "genres": [
-          "Comedy",
-          "Slice of Life"
-        ],
-        "status": "FINISHED",
-        "format": "MANGA",
-        "countryOfOrigin": "CN",
-        "startDate": {
-          "year": 2019,
-          "month": 9,
-          "day": 13
-        },
-        "chapters": 125,
-        "volumes": null,
-        "averageScore": 77,
-        "siteUrl": "https://anilist.co/manga/112378"
-      },
-      {
         "id": 154159,
         "title": {
           "romaji": "Zhe Ge Hun Fanzheng Ye Yao Wandan",
@@ -2091,8 +2062,37 @@
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 80,
+        "averageScore": 79,
         "siteUrl": "https://anilist.co/manga/154159"
+      },
+      {
+        "id": 112378,
+        "title": {
+          "romaji": "Jintian De Ta Yeshi Ruci Keai",
+          "english": "She Is Also Cute Today",
+          "native": "今天的她也是如此可爱"
+        },
+        "description": "\"I'm into someone.\" Cang Shu, a straight-A student who always indulges in learning and has no passion for social contact, actually announces in public that she likes the poor student Qi Lin?! Thanks to a misunderstanding, the two of them begin to get to know each other. When a girl who disdains to make friends meets another girl who desires to be loved, what will occur between them?<br><br>\n(Source: Webcomics)",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx112378-ufgyCtdJMXkw.png",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx112378-ufgyCtdJMXkw.png"
+        },
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "status": "FINISHED",
+        "format": "MANGA",
+        "countryOfOrigin": "CN",
+        "startDate": {
+          "year": 2019,
+          "month": 9,
+          "day": 13
+        },
+        "chapters": 125,
+        "volumes": null,
+        "averageScore": 77,
+        "siteUrl": "https://anilist.co/manga/112378"
       },
       {
         "id": 167372,
@@ -3571,34 +3571,6 @@
         "siteUrl": "https://anilist.co/manga/122342"
       },
       {
-        "id": 97600,
-        "title": {
-          "romaji": "Yogen no Nayuta",
-          "english": "Nayuta of the Prophecy",
-          "native": "予言のナユタ"
-        },
-        "description": "A tale about a prophecy involving a girl with horns who is said to bring destruction upon the world, and her brother.",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx97600-fEIZyenj4c1o.png",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx97600-fEIZyenj4c1o.png"
-        },
-        "genres": [
-          "Supernatural"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "JP",
-        "startDate": {
-          "year": 2015,
-          "month": 7,
-          "day": 4
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": 73,
-        "siteUrl": "https://anilist.co/manga/97600"
-      },
-      {
         "id": 103687,
         "title": {
           "romaji": "Yuusha Goikkou no Kaerimichi",
@@ -3627,6 +3599,34 @@
         "volumes": null,
         "averageScore": 78,
         "siteUrl": "https://anilist.co/manga/103687"
+      },
+      {
+        "id": 97600,
+        "title": {
+          "romaji": "Yogen no Nayuta",
+          "english": "Nayuta of the Prophecy",
+          "native": "予言のナユタ"
+        },
+        "description": "A tale about a prophecy involving a girl with horns who is said to bring destruction upon the world, and her brother.",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx97600-fEIZyenj4c1o.png",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx97600-fEIZyenj4c1o.png"
+        },
+        "genres": [
+          "Supernatural"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "JP",
+        "startDate": {
+          "year": 2015,
+          "month": 7,
+          "day": 4
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": 73,
+        "siteUrl": "https://anilist.co/manga/97600"
       },
       {
         "id": 165485,
@@ -4156,6 +4156,36 @@
         "siteUrl": "https://anilist.co/manga/128900"
       },
       {
+        "id": 121337,
+        "title": {
+          "romaji": "Agineun Akdangeul Kiunda",
+          "english": null,
+          "native": "아기는 악당을 키운다"
+        },
+        "description": "Lablaine had already lived her life three times, and was now living it again. Due to a misinterpretation of an oracle, she had been raised as a \"Child of Fate\" and was asked to choose a guardian. During the first time she lived her life, she lived in a strict knight's household, but when the real \"Child of Fate\" appeared, she was sacrificed as a scapegoat for them. During the second time, she was abused by an outwardly respectable scholar; the third time, she ran away and lived as a beggar. Since the country seems to not be safe for her, she decided to leave it this time. To that end she chose …a family of the biggest and coldest villains in the kingdom. She just tried to get along with them for the time being, but her family has turned out to be absurdly overprotective and doting?!\n",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx121337-Xi9Ws1AfanyR.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx121337-Xi9Ws1AfanyR.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2019,
+          "month": 10,
+          "day": 18
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": 63,
+        "siteUrl": "https://anilist.co/manga/121337"
+      },
+      {
         "id": 121680,
         "title": {
           "romaji": "Appa, Na I Gyeolhon An Hallaeyo!",
@@ -4215,36 +4245,6 @@
         "siteUrl": "https://anilist.co/manga/121110"
       },
       {
-        "id": 121337,
-        "title": {
-          "romaji": "Agineun Akdangeul Kiunda",
-          "english": null,
-          "native": "아기는 악당을 키운다"
-        },
-        "description": "Lablaine had already lived her life three times, and was now living it again. Due to a misinterpretation of an oracle, she had been raised as a \"Child of Fate\" and was asked to choose a guardian. During the first time she lived her life, she lived in a strict knight's household, but when the real \"Child of Fate\" appeared, she was sacrificed as a scapegoat for them. During the second time, she was abused by an outwardly respectable scholar; the third time, she ran away and lived as a beggar. Since the country seems to not be safe for her, she decided to leave it this time. To that end she chose …a family of the biggest and coldest villains in the kingdom. She just tried to get along with them for the time being, but her family has turned out to be absurdly overprotective and doting?!\n",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx121337-Xi9Ws1AfanyR.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx121337-Xi9Ws1AfanyR.jpg"
-        },
-        "genres": [
-          "Action",
-          "Adventure",
-          "Drama"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2019,
-          "month": 10,
-          "day": 18
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": 63,
-        "siteUrl": "https://anilist.co/manga/121337"
-      },
-      {
         "id": 123080,
         "title": {
           "romaji": "Pogguneur Girdeurigo Domachyeobeoryeossda",
@@ -4270,7 +4270,7 @@
         },
         "chapters": 1,
         "volumes": null,
-        "averageScore": 63,
+        "averageScore": 62,
         "siteUrl": "https://anilist.co/manga/123080"
       },
       {
