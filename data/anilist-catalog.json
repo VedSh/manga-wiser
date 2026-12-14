@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T07:41:22.051939+00:00",
+  "fetched_at": "2026-12-14T08:10:56.695061+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -2062,7 +2062,7 @@
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 79,
+        "averageScore": 80,
         "siteUrl": "https://anilist.co/manga/154159"
       },
       {
@@ -4128,34 +4128,6 @@
         "siteUrl": "https://anilist.co/manga/123100"
       },
       {
-        "id": 128900,
-        "title": {
-          "romaji": "Akdanggwa Gyeyang Gajogi Doeeotda",
-          "english": null,
-          "native": "악당과 계약 가족이 되었다"
-        },
-        "description": "<i>Note: Promotional prologue for the homonym web novel.</i>",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx128900-lK6H3PIQ3emS.png",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128900-lK6H3PIQ3emS.png"
-        },
-        "genres": [
-          "Romance"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2020,
-          "month": 7,
-          "day": 29
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": 70,
-        "siteUrl": "https://anilist.co/manga/128900"
-      },
-      {
         "id": 121337,
         "title": {
           "romaji": "Agineun Akdangeul Kiunda",
@@ -4184,6 +4156,34 @@
         "volumes": null,
         "averageScore": 63,
         "siteUrl": "https://anilist.co/manga/121337"
+      },
+      {
+        "id": 128900,
+        "title": {
+          "romaji": "Akdanggwa Gyeyang Gajogi Doeeotda",
+          "english": null,
+          "native": "악당과 계약 가족이 되었다"
+        },
+        "description": "<i>Note: Promotional prologue for the homonym web novel.</i>",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx128900-lK6H3PIQ3emS.png",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128900-lK6H3PIQ3emS.png"
+        },
+        "genres": [
+          "Romance"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2020,
+          "month": 7,
+          "day": 29
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": 70,
+        "siteUrl": "https://anilist.co/manga/128900"
       },
       {
         "id": 121680,
@@ -5119,6 +5119,35 @@
         "siteUrl": "https://anilist.co/manga/41160"
       },
       {
+        "id": 84415,
+        "title": {
+          "romaji": "Ruyi Lang Jun",
+          "english": null,
+          "native": "如意狼君"
+        },
+        "description": "If it weren't for the man who saved the little devil named Zhu Mingquan, would the big, bad wolf Hanyang be trapped in a human house like a dog?<br> \nWhat's more, he's forced to try to transform into a human every day so he can pair up with that kid? <br>\nCome on, he's still a guy~~~<br><br>\n\n(Source: Weixiang Culture, translated)",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx84415-mpROFGtkMpxB.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx84415-mpROFGtkMpxB.jpg"
+        },
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "CN",
+        "startDate": {
+          "year": 2006,
+          "month": 9,
+          "day": 30
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": null,
+        "siteUrl": "https://anilist.co/manga/84415"
+      },
+      {
         "id": 134379,
         "title": {
           "romaji": "Heise Qingdaofu",
@@ -5149,35 +5178,6 @@
         "volumes": null,
         "averageScore": null,
         "siteUrl": "https://anilist.co/manga/134379"
-      },
-      {
-        "id": 84415,
-        "title": {
-          "romaji": "Ruyi Lang Jun",
-          "english": null,
-          "native": "如意狼君"
-        },
-        "description": "If it weren't for the man who saved the little devil named Zhu Mingquan, would the big, bad wolf Hanyang be trapped in a human house like a dog?<br> \nWhat's more, he's forced to try to transform into a human every day so he can pair up with that kid? <br>\nCome on, he's still a guy~~~<br><br>\n\n(Source: Weixiang Culture, translated)",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx84415-mpROFGtkMpxB.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx84415-mpROFGtkMpxB.jpg"
-        },
-        "genres": [
-          "Fantasy",
-          "Romance"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "CN",
-        "startDate": {
-          "year": 2006,
-          "month": 9,
-          "day": 30
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": null,
-        "siteUrl": "https://anilist.co/manga/84415"
       },
       {
         "id": 135265,
