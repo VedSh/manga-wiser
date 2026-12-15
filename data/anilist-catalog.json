@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T08:10:56.695061+00:00",
+  "fetched_at": "2026-12-15T14:20:04.853500+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -4973,6 +4973,35 @@
         "siteUrl": "https://anilist.co/manga/96033"
       },
       {
+        "id": 188106,
+        "title": {
+          "romaji": "Wo de Fuqin",
+          "english": null,
+          "native": "我的父亲"
+        },
+        "description": "Sometimes people ask me, what kind of man was my father? This is his story.\n<BR><BR>\n(Source: Tencent, translated)",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b188106-gztUe4UwvWg4.png",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b188106-gztUe4UwvWg4.png"
+        },
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "CN",
+        "startDate": {
+          "year": 2020,
+          "month": 12,
+          "day": 18
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": null,
+        "siteUrl": "https://anilist.co/manga/188106"
+      },
+      {
         "id": 45245,
         "title": {
           "romaji": "Muyu He Benxiaozhu",
@@ -5029,35 +5058,6 @@
         "volumes": null,
         "averageScore": null,
         "siteUrl": "https://anilist.co/manga/55309"
-      },
-      {
-        "id": 188106,
-        "title": {
-          "romaji": "Wo de Fuqin",
-          "english": null,
-          "native": "我的父亲"
-        },
-        "description": "Sometimes people ask me, what kind of man was my father? This is his story.\n<BR><BR>\n(Source: Tencent, translated)",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b188106-gztUe4UwvWg4.png",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b188106-gztUe4UwvWg4.png"
-        },
-        "genres": [
-          "Comedy",
-          "Slice of Life"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "CN",
-        "startDate": {
-          "year": 2020,
-          "month": 12,
-          "day": 18
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": null,
-        "siteUrl": "https://anilist.co/manga/188106"
       },
       {
         "id": 184247,
