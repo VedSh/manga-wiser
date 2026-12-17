@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T00:32:07.949660+00:00",
+  "fetched_at": "2026-12-17T22:24:17.811696+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -1819,6 +1819,36 @@
         "siteUrl": "https://anilist.co/manga/142287"
       },
       {
+        "id": 160980,
+        "title": {
+          "romaji": "Gao Wu: Denglu Weilai Yi Wan Nian",
+          "english": "Log Into The Future",
+          "native": "高武：登陆未来一万年"
+        },
+        "description": "300 years after mutated beasts ravaged the world, humanity began to lose ground, with only martial arts as their last line of defense. Lu Sheng mysteriously gains the power to journey 10,000 years into the future, only to find humanity has disappeared. However, he acquires the culminated martial arts wisdom to fight back against these monsters, honing his skills to the pinnacle. Armed with this new-found knowledge, can Lu Sheng emerge as the final beacon of hope for humanity's survival?\n<BR><BR>\n(Source: Tapas, edited)",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx160980-KAM0gr3dSMvB.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx160980-KAM0gr3dSMvB.jpg"
+        },
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy"
+        ],
+        "status": "RELEASING",
+        "format": "MANGA",
+        "countryOfOrigin": "CN",
+        "startDate": {
+          "year": 2023,
+          "month": 1,
+          "day": 19
+        },
+        "chapters": null,
+        "volumes": null,
+        "averageScore": 71,
+        "siteUrl": "https://anilist.co/manga/160980"
+      },
+      {
         "id": 107966,
         "title": {
           "romaji": "Wo Laopo Shi Mowang Daren",
@@ -1848,36 +1878,6 @@
         "volumes": null,
         "averageScore": 72,
         "siteUrl": "https://anilist.co/manga/107966"
-      },
-      {
-        "id": 160980,
-        "title": {
-          "romaji": "Gao Wu: Denglu Weilai Yi Wan Nian",
-          "english": "Log Into The Future",
-          "native": "高武：登陆未来一万年"
-        },
-        "description": "300 years after mutated beasts ravaged the world, humanity began to lose ground, with only martial arts as their last line of defense. Lu Sheng mysteriously gains the power to journey 10,000 years into the future, only to find humanity has disappeared. However, he acquires the culminated martial arts wisdom to fight back against these monsters, honing his skills to the pinnacle. Armed with this new-found knowledge, can Lu Sheng emerge as the final beacon of hope for humanity's survival?\n<BR><BR>\n(Source: Tapas, edited)",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx160980-KAM0gr3dSMvB.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx160980-KAM0gr3dSMvB.jpg"
-        },
-        "genres": [
-          "Action",
-          "Drama",
-          "Fantasy"
-        ],
-        "status": "RELEASING",
-        "format": "MANGA",
-        "countryOfOrigin": "CN",
-        "startDate": {
-          "year": 2023,
-          "month": 1,
-          "day": 19
-        },
-        "chapters": null,
-        "volumes": null,
-        "averageScore": 71,
-        "siteUrl": "https://anilist.co/manga/160980"
       },
       {
         "id": 101563,
@@ -2279,37 +2279,34 @@
         "siteUrl": "https://anilist.co/manga/85453"
       },
       {
-        "id": 101419,
+        "id": 141756,
         "title": {
-          "romaji": "Moshi Fanren",
-          "english": "Mortals of the Doom",
-          "native": "末世凡人"
+          "romaji": "Qing Qifu Wo Ba, Eyi Xiaojie!",
+          "english": "Please Bully Me, Miss Villainess!",
+          "native": "请欺负我吧，恶役小姐！"
         },
-        "description": "A meteorite carrying a deadly virus crashed into the earth's atmosphere and turned people into the walking dead... Ok, cliché aside—I clearly remembered I died years after the apocalypse, but why am I waking up this pre-doom high school room? What's worse, I've got only 90 minutes before that meteorite lands!<br><br>(Source: MangaToon)",
+        "description": "Yifang found herself transported into the body of a villainess in an otome game. As the villainess Yvonne, she was supposed to be hated by the readers, as she bullies the FMC and helps the main characters come together. But there seems to be something wrong with this game's main character Elsa!\n<BR><BR><i>\n\"Hey, I told you not to come so close!\"\n<BR><BR>\n\"Oh Yvonne… so how would you like to bully me today...\"</i>\n<br><br>\n(Source: Bilibili, translated)",
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx101419-AqCC7CW2cYh9.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx101419-AqCC7CW2cYh9.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx141756-vIDusikh4O38.png",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx141756-vIDusikh4O38.png"
         },
         "genres": [
-          "Action",
-          "Adventure",
-          "Horror",
-          "Romance",
-          "Sci-Fi",
-          "Supernatural"
+          "Comedy",
+          "Fantasy",
+          "Romance"
         ],
-        "status": "FINISHED",
+        "status": "RELEASING",
         "format": "MANGA",
         "countryOfOrigin": "CN",
         "startDate": {
-          "year": 2018,
-          "month": 1,
-          "day": 19
+          "year": 2021,
+          "month": 9,
+          "day": 26
         },
-        "chapters": 601,
+        "chapters": null,
         "volumes": null,
-        "averageScore": 67,
-        "siteUrl": "https://anilist.co/manga/101419"
+        "averageScore": 80,
+        "siteUrl": "https://anilist.co/manga/141756"
       }
     ],
     "novel": [
