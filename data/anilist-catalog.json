@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T22:24:17.811696+00:00",
+  "fetched_at": "2026-12-18T22:20:58.736565+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -4096,35 +4096,6 @@
         "siteUrl": "https://anilist.co/manga/142432"
       },
       {
-        "id": 123100,
-        "title": {
-          "romaji": "Muhyeopji Choego Akdangui Gwihan Ttarimnida",
-          "english": null,
-          "native": "무협지 최고 악당의 귀한 딸입니다"
-        },
-        "description": "I thought I was reincarnated as the daughter of a wealthy family, but it turns out I was born as the child of the greatest villain in the fantasy world of martial arts. My father doesn't care about me, I'm ostracized by the others, and I'll eventually be murdered as a side antagonist by the male lead, after suffering from my one-sided love.\n<br><br>\nEven worse, this is a world where the weak are the prey of the strong, conceited antagonists.\n<br><br>\nSo, before it's late, I need to learn martial arts and escape!\n<br><br>\nHowever, there was a fatal flaw in my plan...\n<br><br>\nBecause of my notorious father, there were too many people who sought to end my life.\n<br><br>\n\"Wahhh! Dadda! (Daddy!)\"\n<br><br>\n...Will I ever be able to escape safely?\n<br><br>\n<b>Note</b>: This is a promotional one shot manhwa for the novel\n<br><br>\n(Source: Korean publisher, translated)",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx123100-kk22gIL0df4Y.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx123100-kk22gIL0df4Y.jpg"
-        },
-        "genres": [
-          "Fantasy",
-          "Romance"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2019,
-          "month": 12,
-          "day": 31
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": 65,
-        "siteUrl": "https://anilist.co/manga/123100"
-      },
-      {
         "id": 121337,
         "title": {
           "romaji": "Agineun Akdangeul Kiunda",
@@ -4153,6 +4124,35 @@
         "volumes": null,
         "averageScore": 63,
         "siteUrl": "https://anilist.co/manga/121337"
+      },
+      {
+        "id": 123100,
+        "title": {
+          "romaji": "Muhyeopji Choego Akdangui Gwihan Ttarimnida",
+          "english": null,
+          "native": "무협지 최고 악당의 귀한 딸입니다"
+        },
+        "description": "I thought I was reincarnated as the daughter of a wealthy family, but it turns out I was born as the child of the greatest villain in the fantasy world of martial arts. My father doesn't care about me, I'm ostracized by the others, and I'll eventually be murdered as a side antagonist by the male lead, after suffering from my one-sided love.\n<br><br>\nEven worse, this is a world where the weak are the prey of the strong, conceited antagonists.\n<br><br>\nSo, before it's late, I need to learn martial arts and escape!\n<br><br>\nHowever, there was a fatal flaw in my plan...\n<br><br>\nBecause of my notorious father, there were too many people who sought to end my life.\n<br><br>\n\"Wahhh! Dadda! (Daddy!)\"\n<br><br>\n...Will I ever be able to escape safely?\n<br><br>\n<b>Note</b>: This is a promotional one shot manhwa for the novel\n<br><br>\n(Source: Korean publisher, translated)",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx123100-kk22gIL0df4Y.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx123100-kk22gIL0df4Y.jpg"
+        },
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2019,
+          "month": 12,
+          "day": 31
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": 65,
+        "siteUrl": "https://anilist.co/manga/123100"
       },
       {
         "id": 128900,
