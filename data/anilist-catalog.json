@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T22:20:58.736565+00:00",
+  "fetched_at": "2026-12-19T21:37:07.691907+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -283,7 +283,7 @@
         },
         "chapters": 432,
         "volumes": 42,
-        "averageScore": 77,
+        "averageScore": 78,
         "siteUrl": "https://anilist.co/manga/85486"
       },
       {
@@ -2532,7 +2532,7 @@
         },
         "chapters": 168,
         "volumes": 18,
-        "averageScore": 85,
+        "averageScore": 86,
         "siteUrl": "https://anilist.co/manga/70171"
       },
       {
