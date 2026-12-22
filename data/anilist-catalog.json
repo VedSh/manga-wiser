@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T00:57:30.595842+00:00",
+  "fetched_at": "2026-12-22T23:28:33.447170+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -1177,7 +1177,7 @@
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 81,
+        "averageScore": 80,
         "siteUrl": "https://anilist.co/manga/120980"
       },
       {
@@ -2066,35 +2066,6 @@
         "siteUrl": "https://anilist.co/manga/154159"
       },
       {
-        "id": 112378,
-        "title": {
-          "romaji": "Jintian De Ta Yeshi Ruci Keai",
-          "english": "She Is Also Cute Today",
-          "native": "今天的她也是如此可爱"
-        },
-        "description": "\"I'm into someone.\" Cang Shu, a straight-A student who always indulges in learning and has no passion for social contact, actually announces in public that she likes the poor student Qi Lin?! Thanks to a misunderstanding, the two of them begin to get to know each other. When a girl who disdains to make friends meets another girl who desires to be loved, what will occur between them?<br><br>\n(Source: Webcomics)",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx112378-ufgyCtdJMXkw.png",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx112378-ufgyCtdJMXkw.png"
-        },
-        "genres": [
-          "Comedy",
-          "Slice of Life"
-        ],
-        "status": "FINISHED",
-        "format": "MANGA",
-        "countryOfOrigin": "CN",
-        "startDate": {
-          "year": 2019,
-          "month": 9,
-          "day": 13
-        },
-        "chapters": 125,
-        "volumes": null,
-        "averageScore": 77,
-        "siteUrl": "https://anilist.co/manga/112378"
-      },
-      {
         "id": 167372,
         "title": {
           "romaji": "Siling Fashi! Wo Ji Shi Tianzai",
@@ -2126,35 +2097,33 @@
         "siteUrl": "https://anilist.co/manga/167372"
       },
       {
-        "id": 108984,
+        "id": 112378,
         "title": {
-          "romaji": "Quanzhi Fashi",
-          "english": "Versatile Mage",
-          "native": "全职法师"
+          "romaji": "Jintian De Ta Yeshi Ruci Keai",
+          "english": "She Is Also Cute Today",
+          "native": "今天的她也是如此可爱"
         },
-        "description": "Our hero, Mo Fan, inherits a magical necklace—the next day, he wakes up to find that the world has changed. His high school now teaches magic, and students are encouraged to try and become accomplished magicians. A world that ran on science now runs on magic. However, some things are still the same. He still has a teacher who sees him as a hopeless student, classmates who look the same, a father who struggles to make ends meet, and a not-by-blood little sister who can't walk on her own.<br>\nHowever, Mo Fan discovers that the vast majority of magicians can only harness one element of magic. As luck would have it, however, he is an exception—a versatile mage!<br><br>(Source: WebNovel)",
+        "description": "\"I'm into someone.\" Cang Shu, a straight-A student who always indulges in learning and has no passion for social contact, actually announces in public that she likes the poor student Qi Lin?! Thanks to a misunderstanding, the two of them begin to get to know each other. When a girl who disdains to make friends meets another girl who desires to be loved, what will occur between them?<br><br>\n(Source: Webcomics)",
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx108984-rVC5mS3vIp2u.png",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108984-rVC5mS3vIp2u.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx112378-ufgyCtdJMXkw.png",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx112378-ufgyCtdJMXkw.png"
         },
         "genres": [
-          "Action",
           "Comedy",
-          "Drama",
-          "Fantasy"
+          "Slice of Life"
         ],
-        "status": "CANCELLED",
+        "status": "FINISHED",
         "format": "MANGA",
         "countryOfOrigin": "CN",
         "startDate": {
-          "year": 2018,
-          "month": 1,
-          "day": 1
+          "year": 2019,
+          "month": 9,
+          "day": 13
         },
-        "chapters": 1181,
+        "chapters": 125,
         "volumes": null,
-        "averageScore": 66,
-        "siteUrl": "https://anilist.co/manga/108984"
+        "averageScore": 77,
+        "siteUrl": "https://anilist.co/manga/112378"
       },
       {
         "id": 154258,
@@ -2185,6 +2154,37 @@
         "volumes": null,
         "averageScore": 79,
         "siteUrl": "https://anilist.co/manga/154258"
+      },
+      {
+        "id": 108984,
+        "title": {
+          "romaji": "Quanzhi Fashi",
+          "english": "Versatile Mage",
+          "native": "全职法师"
+        },
+        "description": "Our hero, Mo Fan, inherits a magical necklace—the next day, he wakes up to find that the world has changed. His high school now teaches magic, and students are encouraged to try and become accomplished magicians. A world that ran on science now runs on magic. However, some things are still the same. He still has a teacher who sees him as a hopeless student, classmates who look the same, a father who struggles to make ends meet, and a not-by-blood little sister who can't walk on her own.<br>\nHowever, Mo Fan discovers that the vast majority of magicians can only harness one element of magic. As luck would have it, however, he is an exception—a versatile mage!<br><br>(Source: WebNovel)",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx108984-rVC5mS3vIp2u.png",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108984-rVC5mS3vIp2u.png"
+        },
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Fantasy"
+        ],
+        "status": "CANCELLED",
+        "format": "MANGA",
+        "countryOfOrigin": "CN",
+        "startDate": {
+          "year": 2018,
+          "month": 1,
+          "day": 1
+        },
+        "chapters": 1181,
+        "volumes": null,
+        "averageScore": 66,
+        "siteUrl": "https://anilist.co/manga/108984"
       },
       {
         "id": 138726,
@@ -2532,7 +2532,7 @@
         },
         "chapters": 168,
         "volumes": 18,
-        "averageScore": 86,
+        "averageScore": 85,
         "siteUrl": "https://anilist.co/manga/70171"
       },
       {
