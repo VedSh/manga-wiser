@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T23:28:33.447170+00:00",
+  "fetched_at": "2026-12-23T23:25:55.874140+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -873,7 +873,7 @@
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 82,
+        "averageScore": 81,
         "siteUrl": "https://anilist.co/manga/85143"
       },
       {
