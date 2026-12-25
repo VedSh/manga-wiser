@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T23:11:11.305411+00:00",
+  "fetched_at": "2026-12-25T23:09:15.820484+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -1177,7 +1177,7 @@
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 81,
+        "averageScore": 80,
         "siteUrl": "https://anilist.co/manga/120980"
       },
       {
