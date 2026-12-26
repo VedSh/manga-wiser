@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T23:09:15.820484+00:00",
+  "fetched_at": "2026-12-26T22:18:25.882939+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -2532,7 +2532,7 @@
         },
         "chapters": 168,
         "volumes": 18,
-        "averageScore": 85,
+        "averageScore": 86,
         "siteUrl": "https://anilist.co/manga/70171"
       },
       {
@@ -4066,36 +4066,6 @@
         "siteUrl": "https://anilist.co/manga/123206"
       },
       {
-        "id": 142432,
-        "title": {
-          "romaji": "Jaeanggeum Yeongungnimi Gwihwanhasyeotda",
-          "english": null,
-          "native": "재앙급 영웅님이 귀환하셨다"
-        },
-        "description": null,
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx142432-1N3F3Ji1NuF6.png",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx142432-1N3F3Ji1NuF6.png"
-        },
-        "genres": [
-          "Action",
-          "Fantasy",
-          "Supernatural"
-        ],
-        "status": "FINISHED",
-        "format": "ONE_SHOT",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2019,
-          "month": 8,
-          "day": 13
-        },
-        "chapters": 1,
-        "volumes": null,
-        "averageScore": 67,
-        "siteUrl": "https://anilist.co/manga/142432"
-      },
-      {
         "id": 121337,
         "title": {
           "romaji": "Agineun Akdangeul Kiunda",
@@ -4124,6 +4094,36 @@
         "volumes": null,
         "averageScore": 63,
         "siteUrl": "https://anilist.co/manga/121337"
+      },
+      {
+        "id": 142432,
+        "title": {
+          "romaji": "Jaeanggeum Yeongungnimi Gwihwanhasyeotda",
+          "english": null,
+          "native": "재앙급 영웅님이 귀환하셨다"
+        },
+        "description": null,
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx142432-1N3F3Ji1NuF6.png",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx142432-1N3F3Ji1NuF6.png"
+        },
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Supernatural"
+        ],
+        "status": "FINISHED",
+        "format": "ONE_SHOT",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2019,
+          "month": 8,
+          "day": 13
+        },
+        "chapters": 1,
+        "volumes": null,
+        "averageScore": 67,
+        "siteUrl": "https://anilist.co/manga/142432"
       },
       {
         "id": 123100,
@@ -4706,7 +4706,7 @@
         },
         "chapters": 1,
         "volumes": null,
-        "averageScore": 57,
+        "averageScore": 58,
         "siteUrl": "https://anilist.co/manga/53749"
       },
       {
