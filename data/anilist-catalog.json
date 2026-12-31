@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T23:55:17.000614+00:00",
+  "fetched_at": "2026-12-31T23:50:43.494387+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -592,7 +592,7 @@
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 82,
+        "averageScore": 81,
         "siteUrl": "https://anilist.co/manga/132029"
       },
       {
@@ -3857,7 +3857,7 @@
         },
         "chapters": 1,
         "volumes": null,
-        "averageScore": 69,
+        "averageScore": 68,
         "siteUrl": "https://anilist.co/manga/63181"
       },
       {
@@ -4443,7 +4443,7 @@
         },
         "chapters": 1,
         "volumes": null,
-        "averageScore": 59,
+        "averageScore": 58,
         "siteUrl": "https://anilist.co/manga/201721"
       },
       {
