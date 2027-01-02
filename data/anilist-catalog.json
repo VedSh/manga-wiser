@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T23:50:43.494387+00:00",
+  "fetched_at": "2027-01-02T00:00:05.651845+00:00",
   "source": "AniList",
   "test_batch": true,
   "categories": {
@@ -1271,35 +1271,6 @@
         "siteUrl": "https://anilist.co/manga/159441"
       },
       {
-        "id": 163824,
-        "title": {
-          "romaji": "Cheolhyeolgeomga Sanyanggaeui Hoegwi",
-          "english": "Revenge of the Baskerville Bloodhound",
-          "native": "철혈검가 사냥개의 회귀"
-        },
-        "description": "Raised to kill like a pack of loyal hounds, the Baskerville children took countless lives as a band of fearsome assassins. Despite being the shunned illegitimate son of the brood, Vikir served his family faithfully, only to meet his untimely demise at his father’s hands. But when he is inexplicably reborn with a second chance at life, Vikir, armed with the memories and knowledge of his past, swears to rise above the pack and take his revenge. This time, he's ready to bite the hand that feeds.\n<br><br>(Source: Tapas)",
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx163824-KiablxybJD6i.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx163824-KiablxybJD6i.jpg"
-        },
-        "genres": [
-          "Action",
-          "Fantasy"
-        ],
-        "status": "RELEASING",
-        "format": "MANGA",
-        "countryOfOrigin": "KR",
-        "startDate": {
-          "year": 2023,
-          "month": 4,
-          "day": 14
-        },
-        "chapters": null,
-        "volumes": null,
-        "averageScore": 79,
-        "siteUrl": "https://anilist.co/manga/163824"
-      },
-      {
         "id": 132144,
         "title": {
           "romaji": "Hwasangwihwan",
@@ -1330,35 +1301,33 @@
         "siteUrl": "https://anilist.co/manga/132144"
       },
       {
-        "id": 86848,
+        "id": 163824,
         "title": {
-          "romaji": "Oemo Jisangjuui",
-          "english": "Lookism",
-          "native": "외모지상주의"
+          "romaji": "Cheolhyeolgeomga Sanyanggaeui Hoegwi",
+          "english": "Revenge of the Baskerville Bloodhound",
+          "native": "철혈검가 사냥개의 회귀"
         },
-        "description": "Daniel is an unattractive loner who wakes up in a different body. Now tall, handsome, and cooler than ever in his new form, Daniel aims to achieve everything he couldn't before. How far will he go to keep his body... and his secrets?<br><br>(Source: WEBTOON)",
+        "description": "Raised to kill like a pack of loyal hounds, the Baskerville children took countless lives as a band of fearsome assassins. Despite being the shunned illegitimate son of the brood, Vikir served his family faithfully, only to meet his untimely demise at his father’s hands. But when he is inexplicably reborn with a second chance at life, Vikir, armed with the memories and knowledge of his past, swears to rise above the pack and take his revenge. This time, he's ready to bite the hand that feeds.\n<br><br>(Source: Tapas)",
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86848-4CSItSclJUvi.jpg",
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86848-4CSItSclJUvi.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx163824-KiablxybJD6i.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx163824-KiablxybJD6i.jpg"
         },
         "genres": [
           "Action",
-          "Comedy",
-          "Drama",
-          "Supernatural"
+          "Fantasy"
         ],
         "status": "RELEASING",
         "format": "MANGA",
         "countryOfOrigin": "KR",
         "startDate": {
-          "year": 2014,
-          "month": 11,
-          "day": 20
+          "year": 2023,
+          "month": 4,
+          "day": 14
         },
         "chapters": null,
         "volumes": null,
-        "averageScore": 78,
-        "siteUrl": "https://anilist.co/manga/86848"
+        "averageScore": 79,
+        "siteUrl": "https://anilist.co/manga/163824"
       },
       {
         "id": 123573,
@@ -1390,6 +1359,37 @@
         "volumes": null,
         "averageScore": 78,
         "siteUrl": "https://anilist.co/manga/123573"
+      },
+      {
+        "id": 86848,
+        "title": {
+          "romaji": "Oemo Jisangjuui",
+          "english": "Lookism",
+          "native": "외모지상주의"
+        },
+        "description": "Daniel is an unattractive loner who wakes up in a different body. Now tall, handsome, and cooler than ever in his new form, Daniel aims to achieve everything he couldn't before. How far will he go to keep his body... and his secrets?<br><br>(Source: WEBTOON)",
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86848-4CSItSclJUvi.jpg",
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86848-4CSItSclJUvi.jpg"
+        },
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Supernatural"
+        ],
+        "status": "RELEASING",
+        "format": "MANGA",
+        "countryOfOrigin": "KR",
+        "startDate": {
+          "year": 2014,
+          "month": 11,
+          "day": 20
+        },
+        "chapters": null,
+        "volumes": null,
+        "averageScore": 78,
+        "siteUrl": "https://anilist.co/manga/86848"
       },
       {
         "id": 119174,
@@ -2265,7 +2265,7 @@
           "Comedy",
           "Romance"
         ],
-        "status": "RELEASING",
+        "status": "FINISHED",
         "format": "MANGA",
         "countryOfOrigin": "CN",
         "startDate": {
@@ -2273,7 +2273,7 @@
           "month": 6,
           "day": null
         },
-        "chapters": null,
+        "chapters": 529,
         "volumes": null,
         "averageScore": 73,
         "siteUrl": "https://anilist.co/manga/85453"
